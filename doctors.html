@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinarian Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <a href="index.html" class="back-button">
+            🏠 Back to Dashboard
+        </a>
+
+        <h1>Veterinarian Management</h1>
+        <p>Register and manage veterinarian details.</p>
+
+        <div class="welcome">
+            <h2>Register New Veterinarian</h2>
+
+            <form id="doctorForm">
+
+                <p>Doctor Name</p>
+                <input type="text" placeholder="Enter doctor name" required>
+
+                <p>Age</p>
+                <input type="number" placeholder="Enter age">
+
+                <p>Specialization</p>
+                <input type="text" placeholder="e.g. Animal Surgery">
+
+                <p>Qualification</p>
+                <input type="text" placeholder="Enter qualification">
+
+                <p>Contact Number</p>
+                <input type="tel" placeholder="Enter contact number">
+
+                <p>Email</p>
+                <input type="email" placeholder="Enter email">
+
+                <br><br>
+
+                <button type="submit" id="doctorSubmitButton">
+                    Register Veterinarian
+                </button>
+
+                <button type="button" id="cancelDoctorEditButton" style="display:none;">
+                    Cancel Edit
+                </button>
+
+            </form>
+        </div>
+
+        <br>
+        <hr>
+
+        <h2>Registered Veterinarians</h2>
+
+        <input
+            type="text"
+            id="doctorSearch"
+            placeholder="Search by doctor name or specialization"
+        >
+
+        <div id="doctorList"></div>
+
+    </div>
+
+    <script src="js/doctors.js"></script>
+
+</body>
+</html>

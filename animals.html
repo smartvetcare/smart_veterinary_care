@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+        <a href="index.html" class="back-button">
+    🏠 Back to Dashboard
+</a>
+        <h1>Animal Management</h1>
+        <p>Register and manage animal details.</p>
+
+        <div class="welcome">
+        <h2>Register New Animal</h2>
+
+            <form id="animalForm">
+                <p>Animal Name</p>
+                <input type="text" placeholder="Enter animal name" required>
+
+                <p>Animal Type</p>
+                <input type="text" placeholder="Dog, Cat, Cow etc." required>
+
+                <p>Breed</p>
+                <input type="text" placeholder="Enter breed">
+
+                <p>Age</p>
+                <input type="number" placeholder="Enter age">
+
+                <p>Owner Name</p>
+                <input type="text" placeholder="Enter owner name" required>
+
+                <p>Contact Number</p>
+                <input type="tel" placeholder="Enter contact number">
+
+                <br><br>
+                <button type="submit" id="animalSubmitButton">Register Animal</button>
+                <button type="button" id="cancelEditButton" style="display:none;">
+                 Cancel Edit
+                </button>
+            </form>
+        </div>
+
+        <br>
+        <hr>
+        <input
+    type="text"
+    id="animalSearch"
+    placeholder="Search animals by name, type or owner"
+        >
+        <h2>Registered Animals</h2>
+        <div id="animalList"></div>
+        
+    </div>
+
+    <script src="js/animals.js"></script>
+</body>
+</html>

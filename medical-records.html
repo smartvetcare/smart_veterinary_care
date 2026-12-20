@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Records</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <a href="index.html" class="back-button">
+            🏠 Back to Dashboard
+        </a>
+
+        <h1>Medical Records</h1>
+        <p>Maintain animal health and treatment information.</p>
+
+        <div class="welcome">
+            <h2>Add Medical Record</h2>
+
+            <form id="medicalForm">
+
+                <p>Animal Name</p>
+                <input type="text" placeholder="Enter animal name" required>
+
+                <p>Owner Name</p>
+                <input type="text" placeholder="Enter owner name">
+
+                <p>Veterinarian Name</p>
+                <input type="text" placeholder="Enter doctor name">
+
+                <p>Visit Date</p>
+                <input type="date" required>
+
+                <p>Diagnosis</p>
+                <input type="text" placeholder="Enter diagnosis">
+
+                <p>Treatment</p>
+                <input type="text" placeholder="Enter treatment">
+
+                <p>Prescription / Medicine</p>
+                <input type="text" placeholder="Enter medicine details">
+
+                <br><br>
+
+                <button type="submit" id="medicalSubmitButton">
+                    Save Medical Record
+                </button>
+
+                <button type="button" id="cancelMedicalEditButton"
+                    style="display:none;">
+                    Cancel Edit
+                </button>
+
+            </form>
+        </div>
+
+        <br>
+        <hr>
+
+        <h2>Saved Medical Records</h2>
+
+        <input
+            type="text"
+            id="medicalSearch"
+            placeholder="Search by animal, owner or veterinarian"
+        >
+
+        <div id="medicalRecordList"></div>
+
+    </div>
+
+    <script src="js/medical-records.js"></script>
+
+</body>
+</html>

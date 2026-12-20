@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Ambulance Service</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <a href="index.html" class="back-button">
+          🏠 Back to Dashboard
+        </a>
+        
+        <header>
+            <h1>🚑 Animal Ambulance & Pickup Service</h1>
+            <p>Request safe transportation for your animal.</p>
+        </header>
+
+        <div class="welcome">
+
+            <h2>Book Animal Pickup</h2>
+
+            <form id="ambulanceForm">
+
+                <label>Owner Name</label>
+                <input type="text" id="ownerName" required>
+
+                <label>Contact Number</label>
+                <input type="tel" id="contact" required>
+
+                <label>Animal Name</label>
+                <input type="text" id="animalName" required>
+
+                <label>Animal Type</label>
+                <input type="text" id="animalType" required>
+
+                <label>Pickup Address</label>
+                <textarea id="pickupAddress" required></textarea>
+
+                <label>Pickup Date</label>
+                <input type="date" id="pickupDate" required>
+
+                <label>Pickup Time</label>
+                <input type="time" id="pickupTime" required>
+
+                <label>Pickup Priority</label>
+                <select id="pickupPriority" required>
+                    <option value="Normal">Normal</option>
+                    <option value="Emergency">Emergency</option>
+                </select>
+
+                <label>Reason for Pickup</label>
+                <textarea id="pickupReason" required></textarea>
+
+                <button type="submit">Request Animal Pickup</button>
+
+            </form>
+
+        </div>
+
+        <div class="welcome">
+            <h2>Pickup Requests</h2>
+            <div id="ambulanceList"></div>
+        </div>
+
+    </div>
+
+    <script src="js/ambulance.js"></script>
+
+</body>
+</html>

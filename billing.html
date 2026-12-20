@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <a href="index.html" class="back-button">
+            🏠 Back to Dashboard
+        </a>
+
+        <h1>Billing Management</h1>
+        <p>Create and manage veterinary bills.</p>
+
+        <div class="welcome">
+
+            <h2>Generate New Bill</h2>
+
+            <form id="billingForm">
+
+                <p>Owner Name</p>
+                <input type="text" placeholder="Enter owner name" required>
+
+                <p>Animal Name</p>
+                <input type="text" placeholder="Enter animal name" required>
+
+                <p>Consultation Fee (₹)</p>
+                <input type="number" min="0" step="0.01"
+                    placeholder="Enter consultation fee">
+
+                <p>Medicine Charges (₹)</p>
+                <input type="number" min="0" step="0.01"
+                    placeholder="Enter medicine charges">
+
+                <p>Other Charges (₹)</p>
+                <input type="number" min="0" step="0.01"
+                    placeholder="Enter other charges">
+
+                <p>Payment Method</p>
+                <select required>
+                    <option value="">Select payment method</option>
+                    <option value="Cash">Cash</option>
+                    <option value="UPI">UPI</option>
+                    <option value="Card">Card</option>
+                </select>
+
+                <h3>
+                    Total Amount: ₹<span id="billTotal">0.00</span>
+                </h3>
+
+                <br>
+
+                <button type="submit" id="billSubmitButton">
+                    Generate Bill
+                </button>
+
+                <button type="button" id="cancelBillEditButton"
+                    style="display:none;">
+                    Cancel Edit
+                </button>
+
+            </form>
+
+        </div>
+
+        <br>
+        <hr>
+
+        <h2>Generated Bills</h2>
+
+        <input
+            type="text"
+            id="billSearch"
+            placeholder="Search by owner or animal name"
+        >
+
+        <div id="billList"></div>
+
+    </div>
+
+    <script src="js/billing.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <a href="index.html" class="back-button">
+            🏠 Back to Dashboard
+        </a>
+
+        <h1>Medicine Management</h1>
+        <p>Manage veterinary medicine stock.</p>
+
+        <div class="welcome">
+            <h2>Add New Medicine</h2>
+
+            <form id="medicineForm">
+
+                <p>Medicine Name</p>
+                <input type="text" placeholder="Enter medicine name" required>
+
+                <p>Medicine Type</p>
+                <input type="text" placeholder="Tablet, Syrup, Injection etc.">
+
+                <p>Quantity</p>
+                <input type="number" min="0" placeholder="Enter quantity" required>
+
+                <p>Price</p>
+                <input type="number" min="0" step="0.01" placeholder="Enter price">
+
+                <p>Expiry Date</p>
+                <input type="date">
+
+                <p>Manufacturer</p>
+                <input type="text" placeholder="Enter manufacturer">
+
+                <br><br>
+
+                <button type="submit" id="medicineSubmitButton">
+                    Add Medicine
+                </button>
+
+                <button type="button" id="cancelMedicineEditButton"
+                    style="display:none;">
+                    Cancel Edit
+                </button>
+
+            </form>
+        </div>
+
+        <br>
+        <hr>
+
+        <h2>Available Medicines</h2>
+
+        <input
+            type="text"
+            id="medicineSearch"
+            placeholder="Search by medicine name or type"
+        >
+
+        <div id="medicineList"></div>
+
+    </div>
+
+    <script src="js/medicines.js"></script>
+
+</body>
+</html>

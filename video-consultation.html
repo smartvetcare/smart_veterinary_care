@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Video Consultation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <a href="index.html" class="back-button">
+            🏠 Back to Dashboard
+        </a>
+
+        <h1>📹 Emergency Video Consultation</h1>
+
+        <p>
+            Connect with a veterinarian for remote consultation.
+        </p>
+
+        <div class="welcome">
+
+            <h2>Start or Join Video Consultation</h2>
+
+            <p>Your Name</p>
+            <input type="text" id="userName"
+                placeholder="Enter your name">
+
+            <p>Consultation Room ID</p>
+            <input type="text" id="roomId"
+                placeholder="Enter room ID to join">
+
+            <p>Consultation Priority</p>
+            <select id="priority">
+                <option value="Normal">Normal</option>
+                <option value="Emergency">Emergency</option>
+            </select>
+
+            <br><br>
+
+            <button type="button" id="startCallButton">
+                📹 Start New Video Call
+            </button>
+
+            <button type="button" id="joinCallButton">
+                Join Video Call
+            </button>
+
+            <p id="roomMessage">
+                Your meeting room ID will appear here.
+            </p>
+
+            <button type="button" id="copyRoomButton"
+                style="display:none;">
+                Copy Room ID
+            </button>
+
+        </div>
+
+        <br>
+
+        <div class="welcome">
+
+            <h2>Video Consultation Room</h2>
+
+            <p id="callStatus">No active consultation.</p>
+
+            <div id="jitsiContainer"
+                style="width:100%; min-height:400px;">
+            </div>
+
+            <br>
+
+            <button type="button" id="endCallButton"
+                style="display:none;">
+                End Video Call
+            </button>
+
+        </div>
+
+        <p>
+            <strong>Emergency notice:</strong>
+            Video consultation is not a replacement for urgent
+            veterinary hospital care. Do not delay emergency treatment
+            while waiting for a video call.
+        </p>
+
+    </div>
+
+    <script src="https://meet.jit.si/external_api.js"></script>
+    <script src="js/video-consultation.js"></script>
+
+</body>
+</html>

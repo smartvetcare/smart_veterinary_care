@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Management - Smart Veterinary Care</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <a href="index.html" class="back-button">
+            🏠 Back to Dashboard
+        </a>
+
+        <h1>Appointment Management</h1>
+        <p>Book and manage veterinary appointments.</p>
+
+        <div class="welcome">
+
+            <h2>Book New Appointment</h2>
+
+            <form id="appointmentForm">
+
+                <p>Animal Name</p>
+                <input type="text" placeholder="Enter animal name" required>
+
+                <p>Owner Name</p>
+                <input type="text" placeholder="Enter owner name" required>
+
+                <p>Veterinarian Name</p>
+                <input type="text" placeholder="Enter veterinarian name" required>
+
+                <p>Appointment Date</p>
+                <input type="date" required>
+
+                <p>Appointment Time</p>
+                <input type="time" required>
+
+                <p>Reason for Visit</p>
+                <input type="text" placeholder="Enter reason for visit" required>
+
+                <p>Appointment Priority</p>
+                <select required>
+                    <option value="">Select Priority</option>
+                    <option value="Normal">Normal Appointment</option>
+                    <option value="Emergency">🚨 Emergency Appointment</option>
+                </select>
+
+                <br><br>
+
+                <button type="submit" id="appointmentSubmitButton">
+                    Book Appointment
+                </button>
+
+                <button type="button" id="cancelAppointmentEditButton" style="display:none;">
+                    Cancel Edit
+                </button>
+
+            </form>
+
+        </div>
+
+        <br>
+        <hr>
+
+        <h2>📅 Booked Appointments</h2>
+
+        <input
+            type="text"
+            id="appointmentSearch"
+            placeholder="Search by animal, owner or veterinarian"
+        >
+
+        <div id="appointmentList">
+            No normal appointments booked yet.
+        </div>
+
+        <br>
+        <hr>
+
+        <h2>🚨 Emergency Appointments</h2>
+
+        <div id="emergencyList">
+            No emergency appointments booked yet.
+        </div>
+
+    </div>
+
+    <script src="js/appointments.js"></script>
+
+</body>
+</html>
