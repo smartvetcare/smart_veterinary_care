@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaccination & Deworming Reminder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main">
+
+    <a href="index.html" class="back-button">
+        🏠 Back to Dashboard
+    </a>
+
+    <h1>💉 Vaccination & Deworming Reminder</h1>
+
+    <p>Manage animal vaccination and deworming schedules.</p>
+
+    <div class="welcome">
+        <h2>Register New Vaccination Record</h2>
+
+        <form id="vaccinationForm">
+
+            <label>Animal Name</label>
+            <input type="text" id="animalName"
+                placeholder="Enter animal name" required>
+
+            <label>Owner Name</label>
+            <input type="text" id="ownerName"
+                placeholder="Enter owner name" required>
+
+            <label>Animal Type</label>
+            <input type="text" id="animalType"
+                placeholder="Dog, Cat, Cow etc." required>
+
+            <label>Reminder Type</label>
+            <select id="reminderType" required>
+                <option value="">Select Type</option>
+                <option value="Vaccination">Vaccination</option>
+                <option value="Deworming">Deworming</option>
+            </select>
+
+            <label>Vaccine / Medicine Name</label>
+            <input type="text" id="medicineName"
+                placeholder="Enter vaccine or medicine name" required>
+
+            <label>Previous Date</label>
+            <input type="date" id="previousDate" required>
+
+            <label>Next Due Date</label>
+            <input type="date" id="dueDate" required>
+
+            <label>Veterinarian Name</label>
+            <input type="text" id="veterinarianName"
+                placeholder="Enter veterinarian name">
+
+            <label>Notes</label>
+            <textarea id="notes"
+                placeholder="Enter additional information"></textarea>
+
+            <br><br>
+
+            <button type="submit" id="vaccinationSubmitButton">
+                Save Record
+            </button>
+
+            <button type="button" id="cancelVaccinationEditButton"
+                style="display:none;">
+                Cancel Edit
+            </button>
+
+        </form>
+    </div>
+
+    <br>
+
+    <div class="welcome">
+        <h2>🔔 Upcoming & Overdue Reminders</h2>
+        <div id="reminderSummary"></div>
+    </div>
+
+    <br>
+
+    <div class="welcome">
+        <h2>All Vaccination & Deworming Records</h2>
+
+        <input type="text" id="vaccinationSearch"
+            placeholder="Search by animal, owner or medicine">
+
+        <div id="vaccinationList"></div>
+    </div>
+
+</div>
+
+<script src="js/vaccination.js"></script>
+
+</body>
+</html>
