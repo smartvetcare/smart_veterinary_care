@@ -16,6 +16,8 @@ function updateDashboard() {
     const requests =
         JSON.parse(localStorage.getItem("ambulanceRequests")) || [];
 
+    const homeVisits =
+        JSON.parse(localStorage.getItem("homeVisitRequests")) || [];
 
     // Total Animals
     document.getElementById("totalAnimals").textContent =
@@ -41,6 +43,10 @@ function updateDashboard() {
     document.getElementById("totalPickupRequests").textContent =
         requests.length;
 
+    // Total Home Visit Requests
+    document.getElementById("totalHomeVisits").textContent =
+        homeVisits.length;
+        
     // Emergency Pickups
     document.getElementById("totalEmergencyPickups").textContent =
         requests.filter(r => r.priority === "Emergency").length;
