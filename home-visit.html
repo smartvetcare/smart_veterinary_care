@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Veterinary Visit Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main">
+
+    <a href="index.html" class="back-button">
+        🏠 Back to Dashboard
+    </a>
+
+    <h1>🏠 Home Veterinary Visit Booking</h1>
+    <p>Request a veterinarian to visit your animal at home.</p>
+
+    <div class="welcome">
+        <h2>Book a Home Visit</h2>
+
+        <form id="homeVisitForm">
+
+            <label>Owner Name</label>
+            <input type="text" id="ownerName" required>
+
+            <label>Contact Number</label>
+            <input type="tel" id="contactNumber"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                placeholder="Enter 10-digit number" required>
+
+            <label>Animal Name</label>
+            <input type="text" id="animalName" required>
+
+            <label>Animal Type</label>
+            <input type="text" id="animalType"
+                placeholder="Dog, Cat, Cow etc." required>
+
+            <label>Home Address</label>
+            <textarea id="homeAddress"
+                placeholder="Enter complete address" required></textarea>
+
+            <label>Preferred Visit Date</label>
+            <input type="date" id="visitDate" required>
+
+            <label>Preferred Visit Time</label>
+            <input type="time" id="visitTime" required>
+
+            <label>Visit Priority</label>
+            <select id="visitPriority" required>
+                <option value="Normal">Normal</option>
+                <option value="Emergency">Emergency</option>
+            </select>
+
+            <label>Reason for Visit</label>
+            <textarea id="visitReason"
+                placeholder="Describe the reason for the visit"
+                required></textarea>
+
+            <br><br>
+
+            <button type="submit" id="homeVisitSubmitButton">
+                Book Home Visit
+            </button>
+
+            <button type="button" id="cancelHomeVisitEditButton"
+                style="display:none;">
+                Cancel Edit
+            </button>
+
+        </form>
+    </div>
+
+    <br>
+
+    <div class="welcome">
+        <h2>Home Visit Requests</h2>
+
+        <input type="text" id="homeVisitSearch"
+            placeholder="Search by owner or animal name">
+
+        <div id="homeVisitList"></div>
+    </div>
+
+</div>
+
+<script src="js/home-visit.js"></script>
+
+</body>
+</html>
